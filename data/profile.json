@@ -86,6 +86,7 @@
         "IEEE Transactions on Wireless Communications (TWC)",
         "IEEE Transactions on Communications (TCOM)",
         "IEEE Transactions on Vehicular Technology (TVT)",
+        "IEEE Internet of Things Journal (IoTJ)",
         "npj Wireless Technology",
         "IET Smart Cities"
       ]
@@ -99,5 +100,5 @@
       "logo": "assets/schools/cityu.svg"
     }
   ],
-  "updated": "2026-10-10"
+  "updated": "2026-10-24"
 }
