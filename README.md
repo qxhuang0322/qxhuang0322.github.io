@@ -19,6 +19,8 @@
 
 首页精选展示 `isFirstAuthor: true` 且 `featured: true` 的论文，保留论文配图。完整论文页展示所有包含 Qingxiao Huang 署名的文章，按年份倒序，以无图片的编号引用列表呈现。`status` 使用 `published`、`accepted` 或 `preprint`。`sourceUrls` 用于保存来源，不会显示在网页上。不要用虚构链接或 `#` 代替论文链接。
 
+完整论文页提供 All 和 First Author 筛选，支持与搜索组合使用。更名后的期刊论文可用 `preprintTitle`、`preprintDoi` 保留预印本信息，旧标题和 DOI 仍可搜索。
+
 完整引用支持 `volume`（卷）、`issue`（期）、`pages`（页码）、`articleNumber`（文章编号）和 `earlyAccess`（在线优先发表）。只填写已通过出版商或 Crossref 核实的元数据；预印本明确标注，不重复列出同篇论文的期刊版和预印本版。
 
 已接收但尚无公开链接或 DOI 的会议论文可使用 `status: "accepted"`、`publicationType: "conference"`，并在 `sourceNote` 中记录作者确认信息；页面显示 Accepted，不虚构 DOI、页码或论文链接。

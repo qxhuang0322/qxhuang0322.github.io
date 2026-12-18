@@ -161,7 +161,7 @@
   },
   {
     "id": "vehicular-reflection-2026",
-    "title": "Shatter Throughput Ceilings: Leveraging Reflection Surfaces to Enhance Transmissions for Vehicular Fast Data Exchange",
+    "title": "Focus to Elevate: Leveraging Specular Reflecting Surfaces to Unleash MIMO Potential for Fast Vehicular Data Transmission",
     "authors": [
       "Qianyao Ren",
       "Qingxiao Huang",
@@ -170,16 +170,20 @@
       "Phone Lin",
       "Yuguang Fang"
     ],
-    "venue": "arXiv preprint arXiv:2603.02752",
-    "venueShort": "arXiv",
+    "venue": "IEEE Transactions on Mobile Computing",
+    "venueShort": "IEEE TMC",
     "year": 2026,
-    "status": "preprint",
+    "status": "published",
     "isFirstAuthor": false,
     "featured": false,
     "topic": "RIS",
     "summary": "Uses roadside reflecting surfaces and coordinated panel rotation to increase spatial diversity and support high-volume data exchange with moving vehicles.",
-    "doi": "10.48550/arXiv.2603.02752",
+    "doi": "10.1109/TMC.2026.3758701",
     "links": [
+      {
+        "label": "DOI",
+        "url": "https://doi.org/10.1109/TMC.2026.3758701"
+      },
       {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2603.02752"
@@ -190,12 +194,20 @@
       }
     ],
     "sourceUrls": [
-      "https://arxiv.org/abs/2603.02752"
+      "https://arxiv.org/abs/2603.02752",
+      "https://scholars.ln.edu.hk/en/publications/focus-to-elevate-leveraging-specular-reflecting-surfaces-to-unlea/",
+      "https://api.crossref.org/works/10.1109/TMC.2026.3758701"
     ],
     "thumbnail": "assets/publications/vehicular-reflection-2026.png",
     "thumbnailAlt": "Roadside reflecting panel patches provide reflected channels between a base station and a target vehicle, alongside direct transmission and sensitive users.",
     "figureLabel": "Fig. 1",
-    "figureSource": "https://arxiv.org/html/2603.02752v1#S1.F1"
+    "figureSource": "https://arxiv.org/html/2603.02752v1#S1.F1",
+    "preprintTitle": "Shatter Throughput Ceilings: Leveraging Reflection Surfaces to Enhance Transmissions for Vehicular Fast Data Exchange",
+    "preprintDoi": "10.48550/arXiv.2603.02752",
+    "publicationType": "journal",
+    "earlyAccess": true,
+    "publishedDate": "2026-11-30",
+    "sourceNote": "Crossref verifies the journal title, article title, author order and DOI. Lingnan University reports advance online publication on 2026-11-30. The author confirmed on 2026-12-18 that this is the journal version of arXiv:2603.02752."
   },
   {
     "id": "irs-idem-thz-2025",
